@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prof. Dr. R.N. Sarker (Robin) — Radiology & Interventional Radiology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#061222',
+              900: '#0B1F3A',
+              800: '#122C50',
+              700: '#1D3E6E',
+            },
+            teal: {
+              50: '#F0FDFA',
+              100: '#CCFBF1',
+              500: '#14B8A6',
+              600: '#0D9488',
+              700: '#0F766E',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Hind Siliguri', 'system-ui', 'sans-serif'],
+            serif: ['Instrument Serif', 'Georgia', 'serif'],
+            bengali: ['Hind Siliguri', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body.lang-bn {
+      font-family: 'Hind Siliguri', 'Inter', system-ui, sans-serif;
+    }
+    .glass-nav {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .hero-grid-bg {
+      background-image: radial-gradient(rgba(13, 148, 136, 0.09) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .timeline-line::before {
+      content: '';
+      position: absolute;
+      left: 15px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(to bottom, #0D9488, #CBD5E1);
+    }
+    @media (min-width: 768px) {
+      .timeline-line::before {
+        left: 23px;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-100 selection:text-navy-900">
+
+  <!-- Top Verification & Hotline Bar -->
+  <div class="bg-navy-950 text-slate-300 text-[11px] py-1.5 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-teal-400"></i>
+          <span>BM&amp;DC Reg: <strong class="text-white">25279</strong></span>
+        </span>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-teal-400"></i>
+          <span data-i18n="topLocation">Dhaka, Bangladesh</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5">
+          <i data-lucide="phone-call" class="w-3.5 h-3.5 text-teal-400"></i>
+          <span data-i18n="topHotline">BSH Hotline: <strong class="text-white">10633</strong></span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-navy-900 text-white flex items-center justify-center font-serif text-lg tracking-tight shrink-0 shadow-sm">
+          RN
+        </div>
+        <div class="truncate">
+          <div class="text-sm font-semibold text-navy-900 truncate" data-i18n="navName">Prof. Dr. R.N. Sarker (Robin)</div>
+          <div class="text-[11px] text-teal-700 font-medium truncate" data-i18n="navSub">Radiology &amp; Interventional Radiology</div>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-teal-700 transition-colors" data-i18n="navAbout">About</a>
+        <a href="#expertise" class="hover:text-teal-700 transition-colors" data-i18n="navExpertise">Expertise</a>
+        <a href="#procedures" class="hover:text-teal-700 transition-colors" data-i18n="navProcedures">Procedures</a>
+        <a href="#timeline" class="hover:text-teal-700 transition-colors" data-i18n="navCareer">Career</a>
+        <a href="#research" class="hover:text-teal-700 transition-colors" data-i18n="navResearch">Research</a>
+        <a href="#faq" class="hover:text-teal-700 transition-colors" data-i18n="navFaq">FAQ</a>
+        <a href="#chambers" class="hover:text-teal-700 transition-colors" data-i18n="navChambers">Chambers</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="langToggle" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-xs font-semibold text-navy-900 transition-colors flex items-center gap-1.5" aria-label="Switch language">
+          <i data-lucide="languages" class="w-3.5 h-3.5 text-teal-600"></i>
+          <span id="langLabel">বাংলা</span>
+        </button>
+        <button id="openModalNav" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold shadow-sm transition-all">
+          <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i>
+          <span data-i18n="bookBtn">Book Consultation</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2">
+      <a href="#about" class="block py-1.5 text-sm font-medium text-slate-700 hover:text-teal-700 mobile-nav-link" data-i18n="navAbout">About</a>
+      <a href="#expertise" class="block py-1.5 text-sm font-medium text-slate-700 hover:text-teal-700 mobile-nav-link" data-i18n="navExpertise">Expertise</a>
+      <a href="#procedures" class="block py-1.5 text-sm font-medium text-slate-700 hover:text-teal-700 mobile-nav-link" data-i18n="navProcedures">Procedures</a>
+      <a href="#timeline" class="block py-1.5 text-sm font-medium text-slate-700 hover:text-teal-700 mobile-nav-link" data-i18n="navCareer">Career</a>
+      <a href="#research" class="block py-1.5 text-sm font-medium text-slate-700 hover:text-teal-700 mobile-nav-link" data-i18n="navResearch">Research</a>
+      <a href="#faq" class="block py-1.5 text-sm font-medium text-slate-700 hover:text-teal-700 mobile-nav-link" data-i18n="navFaq">FAQ</a>
+      <a href="#chambers" class="block py-1.5 text-sm font-medium text-slate-700 hover:text-teal-700 mobile-nav-link" data-i18n="navChambers">Chambers</a>
+      <button id="openModalMobile" type="button" class="w-full mt-2 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-lg bg-navy-900 text-white text-xs font-semibold">
+        <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i>
+        <span data-i18n="bookBtn">Book Consultation</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-100/80 hero-grid-bg border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Content -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-200/80 text-teal-800 text-xs font-semibold">
+              <span class="w-2 h-2 rounded-full bg-teal-600 animate-pulse"></span>
+              <span data-i18n="heroBadge">Precision Imaging &amp; Minimally Invasive Interventional Care</span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-navy-900 tracking-tight leading-[1.15]">
+                <span data-i18n="heroTitle">Prof. Dr. R.N. Sarker</span>
+                <span class="font-serif italic font-normal text-teal-700" data-i18n="heroAlias">(Robin)</span>
+              </h1>
+              <p class="text-sm sm:text-base font-semibold text-navy-800 leading-relaxed" data-i18n="heroCreds">
+                MBBS (DMC), M.Phil, FCPS (Radiology &amp; Imaging) • Fellow in Interventional Radiology (PGI-Chandigarh) • Advanced Training on CT, MRI &amp; PET-CT (Canada, Singapore &amp; India)
+              </p>
+            </div>
+
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl" data-i18n="heroBio">
+              Senior Consultant &amp; Coordinator of Radiology &amp; Imaging, CT, MRI, PET-CT &amp; Interventional Radiology at Bangladesh Specialized Hospital PLC, and Professor &amp; Unit Head of Interventional Radiology at Dhaka Medical College &amp; Hospital.
+            </p>
+
+            <!-- Primary CTAs -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button id="openModalHero" type="button" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold shadow-sm hover:shadow transition-all">
+                <i data-lucide="calendar-plus" class="w-4 h-4"></i>
+                <span data-i18n="heroCtaBook">Schedule a Consultation</span>
+              </button>
+              <a href="#procedures" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-slate-100 text-navy-900 border border-slate-300 text-sm font-semibold transition-all">
+                <i data-lucide="scan-line" class="w-4 h-4 text-teal-600"></i>
+                <span data-i18n="heroCtaProcedures">Explore Procedures</span>
+              </a>
+            </div>
+
+            <!-- Trust Pills -->
+            <div class="pt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-500 font-medium">
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="award" class="w-4 h-4 text-teal-600"></i>
+                <span>BMA Life Member: <strong class="text-navy-900">LM-1403397</strong></span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="check-circle" class="w-4 h-4 text-teal-600"></i>
+                <span>DGHS Code: <strong class="text-navy-900">43088</strong></span>
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="building-2" class="w-4 h-4 text-teal-600"></i>
+                <span data-i18n="heroBshTag">Director, Millennium Specialized Hospital Ltd.</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Portrait Card -->
+          <div class="lg:col-span-5">
+            <div class="relative max-w-sm mx-auto">
+              <div class="absolute -inset-3 bg-gradient-to-tr from-teal-500/20 via-navy-900/10 to-transparent rounded-3xl blur-xl"></div>
+              <div class="relative bg-white rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden p-4 sm:p-5">
+                <div class="aspect-[4/4.3] rounded-2xl overflow-hidden bg-gradient-to-br from-navy-900 to-navy-800 relative flex items-center justify-center">
+                  <img
+                    id="doctorPhoto"
+                    src="https://www.bdspecializedhospital.com/storage/app/public/media/1678598425.jpg"
+                    alt="Prof. Dr. R.N. Sarker (Robin)"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <div id="photoFallback" class="hidden flex-col items-center justify-center text-white p-6 text-center">
+                    <div class="w-20 h-20 rounded-full bg-teal-600/20 border border-teal-400/40 flex items-center justify-center font-serif text-3xl mb-3">RNS</div>
+                    <p class="text-sm font-semibold">Prof. Dr. R.N. Sarker (Robin)</p>
+                    <p class="text-xs text-slate-300 mt-1">Radiology &amp; Interventional Radiology</p>
+                  </div>
+                  <div class="absolute bottom-3 left-3 right-3 px-3 py-2 rounded-xl bg-navy-950/80 backdrop-blur-md border border-white/15 text-white flex items-center justify-between gap-2">
+                    <span class="text-[11px] font-medium text-teal-300" data-i18n="photoBadge">PGI-Chandigarh Fellow</span>
+                    <span class="text-[11px] text-slate-300">Canada • Singapore • India</span>
+                  </div>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                  <div>
+                    <div class="text-xs font-semibold uppercase tracking-wider text-teal-700" data-i18n="cardRoleLabel">Current Leadership</div>
+                    <div class="text-sm font-semibold text-navy-900 mt-0.5" data-i18n="cardRoleValue">Unit Head, Interventional Radiology (DMCH)</div>
+                  </div>
+                  <a href="https://www.bdspecializedhospital.com/doctor/153" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-slate-100 hover:bg-teal-50 text-navy-900 hover:text-teal-700 transition-colors" title="Official BSH Profile">
+                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Highlights Strip -->
+    <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 -mt-6 relative z-10">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm">
+          <div class="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-3">
+            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+          </div>
+          <div class="text-lg font-bold text-navy-900" data-i18n="stat1Title">DMC K-45 &amp; FCPS</div>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="stat1Desc">MBBS from Dhaka Medical College, M.Phil &amp; FCPS in Radiology &amp; Imaging.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm">
+          <div class="w-9 h-9 rounded-xl bg-navy-900/5 text-navy-900 flex items-center justify-center mb-3">
+            <i data-lucide="globe-2" class="w-5 h-5"></i>
+          </div>
+          <div class="text-lg font-bold text-navy-900" data-i18n="stat2Title">International Training</div>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="stat2Desc">Fellowship at PGI-Chandigarh; advanced CT, MRI &amp; PET-CT training in Canada, Singapore &amp; India.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm">
+          <div class="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-3">
+            <i data-lucide="stethoscope" class="w-5 h-5"></i>
+          </div>
+          <div class="text-lg font-bold text-navy-900" data-i18n="stat3Title">Professor &amp; Unit Head</div>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="stat3Desc">Promoted to Professor at DMCH in May 2019; Senior Consultant &amp; Coordinator at BSH.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm">
+          <div class="w-9 h-9 rounded-xl bg-navy-900/5 text-navy-900 flex items-center justify-center mb-3">
+            <i data-lucide="file-text" class="w-5 h-5"></i>
+          </div>
+          <div class="text-lg font-bold text-navy-900" data-i18n="stat4Title">Published Researcher</div>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed" data-i18n="stat4Desc">Peer-reviewed studies in JDMC on CT-guided FNAC, neuro-imaging &amp; stroke diagnostics.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinical Philosophy & 3-Step Patient Care Pathway -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-8">
+      <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+        <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+          <div class="lg:col-span-5 space-y-3">
+            <span class="text-xs font-bold uppercase tracking-widest text-teal-400" data-i18n="philEyebrow">Patient-Centered Approach</span>
+            <h2 class="text-2xl sm:text-3xl font-bold leading-snug" data-i18n="philHeading">How Precision Radiology Guides Better Treatment</h2>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="philDesc">
+              Every accurate diagnosis and minimally invasive intervention begins with clear imaging, multidisciplinary collaboration, and attentive patient care.
+            </p>
+          </div>
+          <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+              <div class="text-teal-400 font-serif text-2xl mb-1">01</div>
+              <h3 class="text-sm font-bold" data-i18n="step1Title">Clinical Evaluation</h3>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed" data-i18n="step1Desc">Reviewing medical history, prior scans, and referring physician notes.</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+              <div class="text-teal-400 font-serif text-2xl mb-1">02</div>
+              <h3 class="text-sm font-bold" data-i18n="step2Title">High-Resolution Imaging</h3>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed" data-i18n="step2Desc">Tailored CT, MRI, or PET-CT protocols for definitive diagnostic clarity.</p>
+            </div>
+            <div class="rounded-2xl bg-white/5 border border-white/10 p-4">
+              <div class="text-teal-400 font-serif text-2xl mb-1">03</div>
+              <h3 class="text-sm font-bold" data-i18n="step3Title">Targeted Intervention</h3>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed" data-i18n="step3Desc">Image-guided FNAC, biopsy, or minimally invasive procedures with rapid recovery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clinical Expertise Section -->
+    <section id="expertise" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-700" data-i18n="expEyebrow">Clinical Focus</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1" data-i18n="expHeading">Diagnostic &amp; Interventional Expertise</h2>
+        </div>
+        <div class="inline-flex rounded-xl bg-white border border-slate-200 p-1 self-start" role="tablist">
+          <button type="button" data-exp-filter="all" class="exp-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-white transition-colors" data-i18n="tabAll">All</button>
+          <button type="button" data-exp-filter="interventional" class="exp-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition-colors" data-i18n="tabInterventional">Interventional</button>
+          <button type="button" data-exp-filter="diagnostic" class="exp-tab px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition-colors" data-i18n="tabDiagnostic">Diagnostic Imaging</button>
+        </div>
+      </div>
+
+      <div id="expertiseGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Interactive Procedure & Imaging Guide -->
+    <section id="procedures" class="bg-white border-y border-slate-200/80 py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-700" data-i18n="procEyebrow">Patient Education</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1" data-i18n="procHeading">Interactive Imaging &amp; Procedure Guide</h2>
+          <p class="text-sm text-slate-600 mt-2" data-i18n="procSub">Select a procedure below to understand how it works and what to expect.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-6 items-start">
+          <div id="procTabs" class="lg:col-span-5 space-y-2.5">
+            <!-- Rendered by JS -->
+          </div>
+          <div id="procDetail" class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200/90 p-6 sm:p-8">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career & Education Timeline -->
+    <section id="timeline" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+      <div class="max-w-2xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-700" data-i18n="timeEyebrow">Academic &amp; Professional Journey</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1" data-i18n="timeHeading">Education, Fellowships &amp; Leadership</h2>
+      </div>
+
+      <div id="timelineContainer" class="relative timeline-line space-y-6">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Research & Publications -->
+    <section id="research" class="bg-white border-y border-slate-200/80 py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-teal-700" data-i18n="resEyebrow">Academic Contributions</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1" data-i18n="resHeading">Peer-Reviewed Research &amp; Publications</h2>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto">
+            <div class="relative flex-1 sm:w-64">
+              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input id="pubSearch" type="text" placeholder="Search topic or keyword..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 bg-slate-50 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-600" />
+            </div>
+            <div class="inline-flex rounded-xl bg-slate-50 border border-slate-200 p-1 self-start">
+              <button type="button" data-pub-year="all" class="pub-year-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-white transition-colors" data-i18n="yearAll">All</button>
+              <button type="button" data-pub-year="2011–2013" class="pub-year-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition-colors">2011–2013</button>
+              <button type="button" data-pub-year="2009–2010" class="pub-year-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition-colors">2009–2010</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="pubList" class="space-y-4">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient FAQ Accordion -->
+    <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 py-16">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-teal-700" data-i18n="faqEyebrow">Common Questions</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-navy-900 mt-1" data-i18n="faqHeading">Frequently Asked Questions</h2>
+      </div>
+      <div id="faqList" class="space-y-3">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Chambers & Consultation -->
+    <section id="chambers" class="bg-navy-900 text-white py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-teal-400" data-i18n="chamEyebrow">Patient Care &amp; Appointments</span>
+          <h2 class="text-2xl sm:text-3xl font-bold mt-1" data-i18n="chamHeading">Chambers &amp; Hospital Affiliations</h2>
+          <p class="text-slate-300 text-sm mt-2" data-i18n="chamSub">
+            Consult with Prof. Dr. R.N. Sarker (Robin) at his listed diagnostic and hospital centers in Dhaka.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- Chamber 1: BSH -->
+          <div class="rounded-2xl bg-navy-800/80 border border-white/10 p-6 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-teal-500/20 text-teal-300 text-[11px] font-semibold mb-4" data-i18n="bshBadge">Primary Hospital Chamber</div>
+              <h3 class="text-xl font-bold">Bangladesh Specialized Hospital PLC</h3>
+              <p class="text-xs text-teal-300 font-medium mt-1" data-i18n="bshRole">Senior Consultant &amp; Coordinator — Dept. of Radiology &amp; Imaging, CT, MRI, PET-CT &amp; Interventional Radiology</p>
+              <div class="mt-4 space-y-2.5 text-sm text-slate-300">
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-teal-400 shrink-0 mt-0.5"></i>
+                  <span>21 Shyamoli, Mirpur Road, Dhaka-1207, Bangladesh</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <i data-lucide="phone" class="w-4 h-4 text-teal-400 shrink-0"></i>
+                  <span>Hotline: <strong class="text-white">10633</strong> / +8809666700100</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap gap-3">
+              <button type="button" data-book-chamber="Bangladesh Specialized Hospital PLC" class="book-chamber-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition-colors">
+                <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i>
+                <span data-i18n="bookHere">Request Appointment</span>
+              </button>
+              <a href="https://www.bdspecializedhospital.com/doctor/153" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors">
+                <span data-i18n="officialProfile">Official BSH Profile</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Chamber 2: Ibn Sina -->
+          <div class="rounded-2xl bg-navy-800/80 border border-white/10 p-6 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 text-slate-200 text-[11px] font-semibold mb-4" data-i18n="ibnBadge">Diagnostic Chamber (Listed)</div>
+              <h3 class="text-xl font-bold">Ibn Sina Diagnostic &amp; Imaging Center</h3>
+              <p class="text-xs text-teal-300 font-medium mt-1" data-i18n="ibnBranch">Dhanmondi Branch</p>
+              <div class="mt-4 space-y-2.5 text-sm text-slate-300">
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-teal-400 shrink-0 mt-0.5"></i>
+                  <span>House # 48, Road # 9/A, Dhanmondi, Dhaka-1209, Bangladesh</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <i data-lucide="info" class="w-4 h-4 text-teal-400 shrink-0"></i>
+                  <span data-i18n="ibnNote">Listed on Doctorspedia directory for Dhaka consultations.</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap gap-3">
+              <button type="button" data-book-chamber="Ibn Sina Diagnostic & Imaging Center (Dhanmondi)" class="book-chamber-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-xs font-semibold transition-colors">
+                <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i>
+                <span data-i18n="bookHere">Request Appointment</span>
+              </button>
+              <a href="https://www.doctorspedia.co/doctor/prof-dr-r-n-sarker-robin" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors">
+                <span data-i18n="directoryLink">Doctorspedia Listing</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memberships & Verification Strip -->
+        <div class="mt-10 rounded-2xl bg-navy-950/60 border border-white/10 p-5 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-300">
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2">
+            <span><strong class="text-white">BM&amp;DC Reg:</strong> 25279</span>
+            <span><strong class="text-white">DGHS Code:</strong> 43088</span>
+            <span><strong class="text-white">BMA Life Member:</strong> LM-1403397</span>
+            <span><strong class="text-white">BSSP Member:</strong> #217</span>
+          </div>
+          <div class="text-slate-400" data-i18n="directorNote">Director, Millennium Specialized Hospital Limited</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy-950 text-slate-400 py-6 border-t border-white/10 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div data-i18n="footerName">Prof. Dr. R.N. Sarker (Robin) — Medical Portfolio</div>
+      <div class="flex items-center gap-4">
+        <a href="https://www.bdspecializedhospital.com/doctor/153" target="_blank" rel="noopener noreferrer" class="hover:text-teal-400 transition-colors">BSH Profile</a>
+        <a href="https://bsspbd.com/members/" target="_blank" rel="noopener noreferrer" class="hover:text-teal-400 transition-colors">BSSP</a>
+        <a href="https://mshlbd.com/about-us" target="_blank" rel="noopener noreferrer" class="hover:text-teal-400 transition-colors">MSHL</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Appointment Request Modal -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-5 py-4 bg-navy-900 text-white flex items-center justify-between">
+        <div>
+          <h3 id="modalTitle" class="text-base font-bold" data-i18n="modalTitle">Consultation Request</h3>
+          <p class="text-xs text-slate-300" data-i18n="modalSub">Prof. Dr. R.N. Sarker (Robin)</p>
+        </div>
+        <button id="closeModalBtn" type="button" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition-colors" aria-label="Close modal">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <form id="bookingForm" class="p-5 space-y-4">
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="labelChamber">Select Chamber</label>
+          <select id="chamberSelect" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-600">
+            <option value="Bangladesh Specialized Hospital PLC">Bangladesh Specialized Hospital PLC (Shyamoli)</option>
+            <option value="Ibn Sina Diagnostic & Imaging Center (Dhanmondi)">Ibn Sina Diagnostic &amp; Imaging Center (Dhanmondi)</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="labelSlot">Preferred Time Slot</label>
+          <div class="grid grid-cols-2 gap-2">
+            <button type="button" data-slot="Morning" class="slot-btn py-2 px-3 rounded-xl border border-teal-600 bg-teal-50 text-teal-800 text-xs font-semibold" data-i18n="slotMorning">Morning Slot</button>
+            <button type="button" data-slot="Evening" class="slot-btn py-2 px-3 rounded-xl border border-slate-200 bg-white text-slate-600 text-xs font-semibold" data-i18n="slotEvening">Evening Slot</button>
+          </div>
+        </div>
+
+        <div>
+          <label for="patientName" class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="labelName">Patient Name</label>
+          <input id="patientName" type="text" required placeholder="Enter full name" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-600" />
+        </div>
+
+        <div>
+          <label for="patientPhone" class="block text-xs font-semibold text-slate-700 mb-1" data-i18n="labelPhone">Phone Number</label>
+          <input id="patientPhone" type="tel" required placeholder="e.g. 017XXXXXXXX" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-600" />
+        </div>
+
+        <div id="formError" class="hidden text-xs text-red-600 font-medium"></div>
+
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition-colors" data-i18n="submitBtn">
+          Prepare Appointment Summary
+        </button>
+      </form>
+
+      <div id="bookingSuccess" class="hidden p-5 space-y-4">
+        <div class="p-4 rounded-xl bg-teal-50 border border-teal-200 text-teal-900 space-y-2">
+          <div class="flex items-center gap-2 font-bold text-sm">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600"></i>
+            <span data-i18n="summaryReady">Appointment Summary Ready</span>
+          </div>
+          <p id="summaryText" class="text-xs leading-relaxed text-slate-700"></p>
+        </div>
+        <p class="text-xs text-slate-600 leading-relaxed" data-i18n="callInstruction">
+          To confirm your serial directly, please call Bangladesh Specialized Hospital hotline at <strong>10633</strong> or <strong>+8809666700100</strong>.
+        </p>
+        <div class="flex gap-2">
+          <button id="copySummaryBtn" type="button" class="flex-1 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold transition-colors inline-flex items-center justify-center gap-1.5">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span id="copyBtnLabel" data-i18n="copyBtn">Copy Details</span>
+          </button>
+          <button id="resetBookingBtn" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-100 transition-colors" data-i18n="newBtn">
+            New
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const i18n = {
+      en: {
+        topLocation: 'Dhaka, Bangladesh',
+        topHotline: 'BSH Hotline: 10633',
+        navName: 'Prof. Dr. R.N. Sarker (Robin)',
+        navSub: 'Radiology & Interventional Radiology',
+        navAbout: 'About',
+        navExpertise: 'Expertise',
+        navProcedures: 'Procedures',
+        navCareer: 'Career',
+        navResearch: 'Research',
+        navFaq: 'FAQ',
+        navChambers: 'Chambers',
+        bookBtn: 'Book Consultation',
+        heroBadge: 'Precision Imaging & Minimally Invasive Interventional Care',
+        heroTitle: 'Prof. Dr. R.N. Sarker',
+        heroAlias: '(Robin)',
+        heroCreds: 'MBBS (DMC), M.Phil, FCPS (Radiology & Imaging) • Fellow in Interventional Radiology (PGI-Chandigarh) • Advanced Training on CT, MRI & PET-CT (Canada, Singapore & India)',
+        heroBio: 'Senior Consultant & Coordinator of Radiology & Imaging, CT, MRI, PET-CT & Interventional Radiology at Bangladesh Specialized Hospital PLC, and Professor & Unit Head of Interventional Radiology at Dhaka Medical College & Hospital.',
+        heroCtaBook: 'Schedule a Consultation',
+        heroCtaProcedures: 'Explore Procedures',
+        heroBshTag: 'Director, Millennium Specialized Hospital Ltd.',
+        photoBadge: 'PGI-Chandigarh Fellow',
+        cardRoleLabel: 'Current Leadership',
+        cardRoleValue: 'Unit Head, Interventional Radiology (DMCH)',
+        stat1Title: 'DMC K-45 & FCPS',
+        stat1Desc: 'MBBS from Dhaka Medical College, M.Phil & FCPS in Radiology & Imaging.',
+        stat2Title: 'International Training',
+        stat2Desc: 'Fellowship at PGI-Chandigarh; advanced CT, MRI & PET-CT training in Canada, Singapore & India.',
+        stat3Title: 'Professor & Unit Head',
+        stat3Desc: 'Promoted to Professor at DMCH in May 2019; Senior Consultant & Coordinator at BSH.',
+        stat4Title: 'Published Researcher',
+        stat4Desc: 'Peer-reviewed studies in JDMC on CT-guided FNAC, neuro-imaging & stroke diagnostics.',
+        philEyebrow: 'Patient-Centered Approach',
+        philHeading: 'How Precision Radiology Guides Better Treatment',
+        philDesc: 'Every accurate diagnosis and minimally invasive intervention begins with clear imaging, multidisciplinary collaboration, and attentive patient care.',
+        step1Title: 'Clinical Evaluation',
+        step1Desc: 'Reviewing medical history, prior scans, and referring physician notes.',
+        step2Title: 'High-Resolution Imaging',
+        step2Desc: 'Tailored CT, MRI, or PET-CT protocols for definitive diagnostic clarity.',
+        step3Title: 'Targeted Intervention',
+        step3Desc: 'Image-guided FNAC, biopsy, or minimally invasive procedures with rapid recovery.',
+        expEyebrow: 'Clinical Focus',
+        expHeading: 'Diagnostic & Interventional Expertise',
+        tabAll: 'All',
+        tabInterventional: 'Interventional',
+        tabDiagnostic: 'Diagnostic Imaging',
+        procEyebrow: 'Patient Education',
+        procHeading: 'Interactive Imaging & Procedure Guide',
+        procSub: 'Select a procedure below to understand how it works and what to expect.',
+        timeEyebrow: 'Academic & Professional Journey',
+        timeHeading: 'Education, Fellowships & Leadership',
+        resEyebrow: 'Academic Contributions',
+        resHeading: 'Peer-Reviewed Research & Publications',
+        yearAll: 'All',
+        faqEyebrow: 'Common Questions',
+        faqHeading: 'Frequently Asked Questions',
+        chamEyebrow: 'Patient Care & Appointments',
+        chamHeading: 'Chambers & Hospital Affiliations',
+        chamSub: 'Consult with Prof. Dr. R.N. Sarker (Robin) at his listed diagnostic and hospital centers in Dhaka.',
+        bshBadge: 'Primary Hospital Chamber',
+        bshRole: 'Senior Consultant & Coordinator — Dept. of Radiology & Imaging, CT, MRI, PET-CT & Interventional Radiology',
+        ibnBadge: 'Diagnostic Chamber (Listed)',
+        ibnBranch: 'Dhanmondi Branch',
+        ibnNote: 'Listed on Doctorspedia directory for Dhaka consultations.',
+        bookHere: 'Request Appointment',
+        officialProfile: 'Official BSH Profile',
+        directoryLink: 'Doctorspedia Listing',
+        directorNote: 'Director, Millennium Specialized Hospital Limited',
+        footerName: 'Prof. Dr. R.N. Sarker (Robin) — Medical Portfolio',
+        modalTitle: 'Consultation Request',
+        modalSub: 'Prof. Dr. R.N. Sarker (Robin)',
+        labelChamber: 'Select Chamber',
+        labelSlot: 'Preferred Time Slot',
+        slotMorning: 'Morning Slot',
+        slotEvening: 'Evening Slot',
+        labelName: 'Patient Name',
+        labelPhone: 'Phone Number',
+        submitBtn: 'Prepare Appointment Summary',
+        summaryReady: 'Appointment Summary Ready',
+        callInstruction: 'To confirm your serial directly, please call Bangladesh Specialized Hospital hotline at 10633 or +8809666700100.',
+        copyBtn: 'Copy Details',
+        newBtn: 'New'
+      },
+      bn: {
+        topLocation: 'ঢাকা, বাংলাদেশ',
+        topHotline: 'BSH হটলাইন: ১০৬৩৩',
+        navName: 'প্রফেসর ডক্টর আর. এন. সরকার (রবিন)',
+        navSub: 'রেডিওলজি ও ইন্টারভেনশনাল রেডিওলজি',
+        navAbout: 'পরিচিতি',
+        navExpertise: 'বিশেষজ্ঞতা',
+        navProcedures: 'প্রসিডিউর গাইড',
+        navCareer: 'কর্মজীবন',
+        navResearch: 'গবেষণা',
+        navFaq: 'প্রশ্নোত্তর',
+        navChambers: 'চেম্বার',
+        bookBtn: 'অ্যাপয়েন্টমেন্ট',
+        heroBadge: 'নির্ভুল ইমেজিং ও আধুনিক ইন্টারভেনশনাল চিকিৎসা',
+        heroTitle: 'প্রফেসর ডক্টর আর. এন. সরকার',
+        heroAlias: '(রবিন)',
+        heroCreds: 'এমবিবিএস (ডিএমসি), এম.ফিল, এফসিপিএস (রেডিওলজি অ্যান্ড ইমেজিং) • ফেলো ইন ইন্টারভেনশনাল রেডিওলজি (PGI-Chandigarh) • সিটি, এমআরআই ও পেট-সিটি উচ্চতর প্রশিক্ষণ (কানাডা, সিঙ্গাপুর ও ভারত)',
+        heroBio: 'বাংলাদেশ স্পেশালাইজড হাসপাতাল পিএলসি-তে রেডিওলজি অ্যান্ড ইমেজিং, সিটি, এমআরআই, পেট-সিটি ও ইন্টারভেনশনাল রেডিওলজি বিভাগের সিনিয়র কনসালটেন্ট ও কো-অর্ডিনেটর এবং ঢাকা মেডিকেল কলেজ ও হাসপাতালের ইন্টারভেনশনাল রেডিওলজি ইউনিট প্রধান।',
+        heroCtaBook: 'অ্যাপয়েন্টমেন্ট নিন',
+        heroCtaProcedures: 'প্রসিডিউর দেখুন',
+        heroBshTag: 'পরিচালক, মিলেনিয়াম স্পেশালাইজড হাসপাতাল লি.',
+        photoBadge: 'PGI-Chandigarh ফেলো',
+        cardRoleLabel: 'বর্তমান নেতৃত্ব',
+        cardRoleValue: 'ইউনিট প্রধান, ইন্টারভেনশনাল রেডিওলজি (ডিএমসিএইচ)',
+        stat1Title: 'ডিএমসি কে-৪৫ ও এফসিপিএস',
+        stat1Desc: 'ঢাকা মেডিকেল কলেজ থেকে এমবিবিএস এবং রেডিওলজি অ্যান্ড ইমেজিং-এ এম.ফিল ও এফসিপিএস।',
+        stat2Title: 'আন্তর্জাতিক প্রশিক্ষণ',
+        stat2Desc: 'ভারতের PGI-Chandigarh থেকে ফেলোশিপ; কানাডা, সিঙ্গাপুর ও ভারতে সিটি, এমআরআই ও পেট-সিটি প্রশিক্ষণ।',
+        stat3Title: 'অধ্যাপক ও ইউনিট প্রধান',
+        stat3Desc: '২০১৯ সালের মে মাসে ডিএমসিতে অধ্যাপক পদে পদোন্নতি; বিএসএইচ-এ সিনিয়র কনসালটেন্ট ও কো-অর্ডিনেটর।',
+        stat4Title: 'প্রকাশিত গবেষক',
+        stat4Desc: 'সিটি-গাইডেড এফএনএসি, নিউরো-ইমেজিং ও স্ট্রোক ডায়াগনস্টিকস বিষয়ে জেডিএমসি জার্নালে গবেষণা।',
+        philEyebrow: 'রোগীকেন্দ্রিক চিকিৎসা পদ্ধতি',
+        philHeading: 'নির্ভুল রেডিওলজি যেভাবে সঠিক চিকিৎসায় সাহায্য করে',
+        philDesc: 'প্রতিটি সঠিক রোগ নির্ণয় এবং আধুনিক ইন্টারভেনশনাল চিকিৎসার ভিত্তি হলো স্পষ্ট ইমেজিং, বিশেষজ্ঞদের সমন্বয় ও যত্নশীল সেবা।',
+        step1Title: 'ক্লিনিক্যাল মূল্যায়ন',
+        step1Desc: 'রোগীর ইতিহাস, পূর্ববর্তী রিপোর্ট ও রেফারেন্স পর্যালোচনা।',
+        step2Title: 'উচ্চমানের ইমেজিং',
+        step2Desc: 'রোগ নির্ণয়ের জন্য উপযুক্ত সিটি, এমআরআই বা পেট-সিটি প্রোটোকল।',
+        step3Title: 'টার্গেটেড ইন্টারভেনশন',
+        step3Desc: 'ইমেজ-গাইডেড এফএনএসি, বায়োপসি বা দ্রুত আরোগ্যদায়ক প্রসিডিউর।',
+        expEyebrow: 'চিকিৎসা সেবা',
+        expHeading: 'ডায়াগনস্টিক ও ইন্টারভেনশনাল বিশেষজ্ঞতা',
+        tabAll: 'সবগুলো',
+        tabInterventional: 'ইন্টারভেনশনাল',
+        tabDiagnostic: 'ডায়াগনস্টিক ইমেজিং',
+        procEyebrow: 'রোগী সচেতনতা',
+        procHeading: 'ইমেজিং ও প্রসিডিউর গাইড',
+        procSub: 'পদ্ধতিগুলো কীভাবে কাজ করে এবং প্রস্তুতি কী তা জানতে নিচের যেকোনো প্রসিডিউরে ক্লিক করুন।',
+        timeEyebrow: 'একাডেমিক ও পেশাগত পথচলা',
+        timeHeading: 'শিক্ষা, ফেলোশিপ ও নেতৃত্ব',
+        resEyebrow: 'গবেষণা ও প্রকাশনা',
+        resHeading: 'পিয়ার-রিভিউড গবেষণাপত্রসমূহ',
+        yearAll: 'সবগুলো',
+        faqEyebrow: 'সাধারণ জিজ্ঞাসা',
+        faqHeading: 'সচরাচর জিজ্ঞাসিত প্রশ্নোত্তর',
+        chamEyebrow: 'রোগী দেখা ও সিরিয়াল',
+        chamHeading: 'চেম্বার ও হাসপাতাল পরিচিতি',
+        chamSub: 'প্রফেসর ডক্টর আর. এন. সরকার (রবিন)-এর পরামর্শের জন্য ঢাকার তালিকাভুক্ত হাসপাতাল ও ডায়াগনস্টিক সেন্টারসমূহ।',
+        bshBadge: 'প্রধান হাসপাতাল চেম্বার',
+        bshRole: 'সিনিয়র কনসালটেন্ট ও কো-অর্ডিনেটর — রেডিওলজি অ্যান্ড ইমেজিং, সিটি, এমআরআই, পেট-সিটি ও ইন্টারভেনশনাল রেডিওলজি',
+        ibnBadge: 'ডায়াগনস্টিক চেম্বার (তালিকাভুক্ত)',
+        ibnBranch: 'ধানমন্ডি শাখা',
+        ibnNote: 'Doctorspedia ডিরেক্টরিতে ঢাকার চেম্বার হিসেবে তালিকাভুক্ত।',
+        bookHere: 'অ্যাপয়েন্টমেন্ট অনুরোধ',
+        officialProfile: 'অফিশিয়াল BSH প্রোফাইল',
+        directoryLink: 'Doctorspedia প্রোফাইল',
+        directorNote: 'পরিচালক, মিলেনিয়াম স্পেশালাইজড হাসপাতাল লিমিটেড',
+        footerName: 'প্রফেসর ডক্টর আর. এন. সরকার (রবিন) — মেডিকেল পোর্টফোলিও',
+        modalTitle: 'কনসালটেশন অনুরোধ',
+        modalSub: 'প্রফেসর ডক্টর আর. এন. সরকার (রবিন)',
+        labelChamber: 'চেম্বার নির্বাচন করুন',
+        labelSlot: 'পছন্দের সময়',
+        slotMorning: 'সকালের স্লট',
+        slotEvening: 'বিকেলের স্লট',
+        labelName: 'রোগীর নাম',
+        labelPhone: 'মোবাইল নম্বর',
+        submitBtn: 'অ্যাপয়েন্টমেন্ট সামারি তৈরি করুন',
+        summaryReady: 'অ্যাপয়েন্টমেন্ট সামারি প্রস্তুত',
+        callInstruction: 'সরাসরি সিরিয়াল নিশ্চিত করতে বাংলাদেশ স্পেশালাইজড হাসপাতালের হটলাইনে (10633 অথবা +8809666700100) কল করুন।',
+        copyBtn: 'তথ্য কপি করুন',
+        newBtn: 'নতুন'
+      }
+    };
+
+    const expertiseData = [
+      {
+        category: 'interventional',
+        icon: 'crosshair',
+        titleEn: 'Interventional Radiology',
+        titleBn: 'ইন্টারভেনশনাল রেডিওলজি',
+        descEn: 'Minimally invasive, image-guided diagnostic and therapeutic procedures as Unit Head at DMCH and Coordinator at BSH.',
+        descBn: 'অস্ত্রোপচার ছাড়াই ইমেজ-গাইডেড আধুনিক ডায়াগনস্টিক ও ইন্টারভেনশনাল চিকিৎসা পদ্ধতি।'
+      },
+      {
+        category: 'interventional',
+        icon: 'syringe',
+        titleEn: 'CT-Guided Transthoracic FNAC & Biopsy',
+        titleBn: 'সিটি-গাইডেড এফএনএসি ও বায়োপসি',
+        descEn: 'Precision CT-guided tissue sampling for sonographically non-approachable intrathoracic, pulmonary, hilar, and mediastinal masses.',
+        descBn: 'আল্ট্রাসাউন্ডে অগম্য বক্ষ ও ফুসফুসের টিউমার বা মাংসপিণ্ড নির্ণয়ে নির্ভুল সিটি-গাইডেড এফএনএসি।'
+      },
+      {
+        category: 'diagnostic',
+        icon: 'scan',
+        titleEn: 'Advanced CT & MRI Diagnostics',
+        titleBn: 'উচ্চতর সিটি ও এমআরআই ডায়াগনস্টিকস',
+        descEn: 'Comprehensive cross-sectional imaging interpretation backed by international training in Canada, Singapore, and India.',
+        descBn: 'কানাডা, সিঙ্গাপুর ও ভারতে উচ্চতর প্রশিক্ষণপ্রাপ্ত আধুনিক সিটি স্ক্যান ও এমআরআই বিশ্লেষণ।'
+      },
+      {
+        category: 'diagnostic',
+        icon: 'activity',
+        titleEn: 'PET-CT Oncologic Imaging',
+        titleBn: 'পেট-সিটি (PET-CT) অনকোলজিক ইমেজিং',
+        descEn: 'Specialized metabolic and anatomical PET-CT evaluation for accurate cancer staging and treatment response assessment.',
+        descBn: 'ক্যান্সার নির্ণয়, স্টেজিং ও চিকিৎসার অগ্রগতি মূল্যায়নে বিশেষায়িত পেট-সিটি ইমেজিং।'
+      },
+      {
+        category: 'diagnostic',
+        icon: 'brain',
+        titleEn: 'Neuro & Cerebrovascular Imaging',
+        titleBn: 'নিউরো ও স্ট্রোক ইমেজিং',
+        descEn: 'Pre-operative CT evaluation of posterior fossa tumours and clinical-radiological correlation in acute stroke.',
+        descBn: 'ব্রেন টিউমার (পোস্টেরিয়র ফসা) এবং স্ট্রোক রোগীদের ক্লিনিক্যাল ও সিটি স্ক্যান মূল্যায়ন।'
+      },
+      {
+        category: 'interventional',
+        icon: 'shield-plus',
+        titleEn: 'Pain & Multidisciplinary Care',
+        titleBn: 'ব্যথা ও মাল্টিডিসিপ্লিনারি সেবা',
+        descEn: 'Member of the Bangladesh Society for Study of Pain (BSSP), collaborating across oncology, surgery, and neurology.',
+        descBn: 'বাংলাদেশ সোসাইটি ফর স্টাডি অব পেইন (BSSP)-এর সদস্য হিসেবে সমন্বিত চিকিৎসা সহযোগিতা।'
+      }
+    ];
+
+    const proceduresData = [
+      {
+        id: 'fnac',
+        icon: 'syringe',
+        titleEn: 'CT-Guided FNAC & Biopsy',
+        titleBn: 'সিটি-গাইডেড এফএনএসি ও বায়োপসি',
+        tagEn: 'Minimally Invasive',
+        tagBn: 'সার্জারি ছাড়াই',
+        whatEn: 'Uses real-time CT imaging to guide a fine needle directly to deep lung, mediastinal, or abdominal lesions that cannot be reached safely by ultrasound alone.',
+        whatBn: 'আল্ট্রাসাউন্ডে স্পষ্ট না হওয়া ফুসফুস বা বক্ষের গভীরের টিউমার বা মাংসপিণ্ড থেকে সিটি স্ক্যানের সাহায্যে সূক্ষ্ম সুইয়ের মাধ্যমে নমুনা সংগ্রহ করা হয়।',
+        prepEn: 'Bring recent coagulation/platelet reports and prior chest CT films. Performed under local anesthesia with minimal discomfort.',
+        prepBn: 'সাম্প্রতিক রক্ত পরীক্ষার (কোগুলেশন) রিপোর্ট ও পূর্ববর্তী সিটি স্ক্যান সাথে আনুন। লোকাল অ্যানেস্থেশিয়ার মাধ্যমে এটি করা হয়।'
+      },
+      {
+        id: 'petct',
+        icon: 'activity',
+        titleEn: 'PET-CT Scan Evaluation',
+        titleBn: 'পেট-সিটি (PET-CT) স্ক্যান',
+        tagEn: 'Oncology & Staging',
+        tagBn: 'ক্যান্সার মূল্যায়ন',
+        whatEn: 'Combines metabolic PET imaging with high-resolution CT to detect active tumor cells, stage cancers accurately, and monitor response to therapy.',
+        whatBn: 'শরীরের কোষীয় বিপাকীয় কার্যকলাপ ও সিটি স্ক্যান একত্রে যুক্ত করে ক্যান্সারের বিস্তৃতি এবং চিকিৎসার ফলাফল নিখুঁতভাবে নির্ণয় করে।',
+        prepEn: 'Typically requires 4–6 hours of fasting prior to the scan and keeping blood sugar well controlled.',
+        prepBn: 'সাধারণত পরীক্ষার আগে ৪–৬ ঘণ্টা খালি পেটে থাকতে হয় এবং রক্তের শর্করা নিয়ন্ত্রণে রাখা প্রয়োজন হয়।'
+      },
+      {
+        id: 'mri',
+        icon: 'brain',
+        titleEn: 'MRI & Neuro-Imaging',
+        titleBn: 'এমআরআই ও নিউরো ইমেজিং',
+        tagEn: 'Radiation-Free',
+        tagBn: 'রেডিয়েশন মুক্ত',
+        whatEn: 'High-field magnetic resonance imaging for detailed evaluation of the brain, spine, joints, liver, and soft tissues without ionizing radiation.',
+        whatBn: 'ক্ষতিকর রেডিয়েশন ছাড়াই মস্তিষ্ক, মেরুদণ্ড, জয়েন্ট ও নরম টিস্যুর অতি সূক্ষ্ম ছবি ও রোগ নির্ণয়।',
+        prepEn: 'Inform the radiology team of any metallic implants, pacemakers, or claustrophobia before entering the MRI suite.',
+        prepBn: 'শরীরে কোনো ধাতব ইমপ্ল্যান্ট বা পেসমেকার থাকলে পরীক্ষা শুরুর আগেই টেকনোলজিস্ট ও চিকিৎসককে জানান।'
+      },
+      {
+        id: 'ir',
+        icon: 'crosshair',
+        titleEn: 'Interventional Radiology Procedures',
+        titleBn: 'ইন্টারভেনশনাল রেডিওলজি',
+        tagEn: 'Image-Guided Therapy',
+        tagBn: 'ইমেজ-গাইডেড চিকিৎসা',
+        whatEn: 'Targeted, pinhole procedures performed under CT, ultrasound, or fluoroscopic guidance as an alternative to conventional open surgery.',
+        whatBn: 'বড় কাটাছেঁড়া ছাড়াই সিটি, আল্ট্রাসাউন্ড বা ফ্লুরোস্কোপির সাহায্যে সুনির্দিষ্ট স্থানে চিকিৎসা প্রদান, যা দ্রুত সুস্থ হতে সাহায্য করে।',
+        prepEn: 'Requires a brief pre-procedure consultation with Prof. Dr. R.N. Sarker (Robin) to review imaging and lab parameters.',
+        prepBn: 'প্রসিডিউরের আগে প্রফেসর ডক্টর আর. এন. সরকার (রবিন)-এর সাথে পূর্ববর্তী রিপোর্টসহ পরামর্শ করে নেওয়া প্রয়োজন।'
+      }
+    ];
+
+    const timelineData = [
+      {
+        period: 'Current',
+        periodBn: 'বর্তমান',
+        titleEn: 'Senior Consultant & Coordinator — Bangladesh Specialized Hospital PLC',
+        titleBn: 'সিনিয়র কনসালটেন্ট ও কো-অর্ডিনেটর — বাংলাদেশ স্পেশালাইজড হাসপাতাল পিএলসি',
+        descEn: 'Leading the Dept. of Radiology & Imaging, CT, MRI, PET-CT & Interventional Radiology at BSH, Dhaka; also serving as Director of Millennium Specialized Hospital Limited.',
+        descBn: 'বিএসএইচ-এর রেডিওলজি, সিটি, এমআরআই, পেট-সিটি ও ইন্টারভেনশনাল রেডিওলজি বিভাগের সমন্বয়ক এবং মিলেনিয়াম স্পেশালাইজড হাসপাতাল লিমিটেডের পরিচালক।'
+      },
+      {
+        period: 'May 2019 – Present',
+        periodBn: 'মে ২০১৯ – বর্তমান',
+        titleEn: 'Professor (Radiology & Imaging) & Unit Head, Interventional Radiology — DMCH',
+        titleBn: 'অধ্যাপক (রেডিওলজি অ্যান্ড ইমেজিং) ও ইউনিট প্রধান, ইন্টারভেনশনাল রেডিওলজি — ডিএমসিএইচ',
+        descEn: 'Promoted to Professor of Radiology & Imaging at Dhaka Medical College & Hospital by the Ministry of Health & Family Welfare on 29 May 2019.',
+        descBn: '২৯ মে ২০১৯ তারিখে স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের প্রজ্ঞাপনে ঢাকা মেডিকেল কলেজে অধ্যাপক পদে পদোন্নতি।'
+      },
+      {
+        period: 'Fellowship & International Training',
+        periodBn: 'ফেলোশিপ ও আন্তর্জাতিক প্রশিক্ষণ',
+        titleEn: 'Fellow in Interventional Radiology (PGI-Chandigarh) & Advanced CT/MRI/PET-CT',
+        titleBn: 'ইন্টারভেনশনাল রেডিওলজি ফেলোশিপ (PGI-Chandigarh) ও সিটি/এমআরআই/পেট-সিটি প্রশিক্ষণ',
+        descEn: 'Completed Interventional Radiology fellowship at PGI-Chandigarh (India) and advanced CT, MRI & PET-CT training in Canada, Singapore, and India.',
+        descBn: 'ভারতের PGI-Chandigarh থেকে ফেলোশিপ এবং কানাডা, সিঙ্গাপুর ও ভারত থেকে সিটি, এমআরআই ও পেট-সিটির ওপর উচ্চতর প্রশিক্ষণ।'
+      },
+      {
+        period: '2009 – 2011',
+        periodBn: '২০০৯ – ২০১১',
+        titleEn: 'Assistant Professor, Dept. of Radiology & Imaging — DMCH',
+        titleBn: 'সহকারী অধ্যাপক, রেডিওলজি অ্যান্ড ইমেজিং বিভাগ — ডিএমসিএইচ',
+        descEn: 'Conducted and published foundational clinical research in the Journal of Dhaka Medical College on CT-guided FNAC and cerebrovascular imaging.',
+        descBn: 'ঢাকা মেডিকেল কলেজে সহকারী অধ্যাপক হিসেবে দায়িত্ব পালন ও জেডিএমসি জার্নালে একাধিক গবেষণাপত্র প্রকাশ।'
+      },
+      {
+        period: 'Academic Foundation',
+        periodBn: 'উচ্চশিক্ষা ও এমবিবিএস',
+        titleEn: 'MBBS (DMC K-45), M.Phil & FCPS (Radiology & Imaging)',
+        titleBn: 'এমবিবিএস (ডিএমসি কে-৪৫), এম.ফিল ও এফসিপিএস (রেডিওলজি অ্যান্ড ইমেজিং)',
+        descEn: 'Graduated in Medicine from Dhaka Medical College (K-45 batch), followed by M.Phil and FCPS postgraduate specialization in Radiology & Imaging.',
+        descBn: 'ঢাকা মেডিকেল কলেজ (কে-৪৫ ব্যাচ) থেকে এমবিবিএস এবং পরবর্তীতে রেডিওলজি অ্যান্ড ইমেজিং-এ এম.ফিল ও এফসিপিএস ডিগ্রি অর্জন।'
+      }
+    ];
+
+    const publicationsData = [
+      {
+        year: '2011–2013',
+        yearLabel: '2013',
+        title: 'Diagnostic Accuracy of Computed Tomography in the Pre-Operative Evaluation of Posterior Fossa Tumour',
+        authors: 'Sarker T, Sarker RN, Rabbi AF, Das K, Hossain A',
+        journal: 'Journal of Dhaka Medical College, Vol. 21, No. 2, Oct 2012 (Published June 2013), pp. 188–196',
+        url: 'https://www.banglajol.info/index.php/JDMC/article/view/15357'
+      },
+      {
+        year: '2011–2013',
+        yearLabel: '2011',
+        title: 'Computed Tomography Guided Transthoracic Fine Needle Aspiration Cytology in the Diagnosis of Sonographically Non-Approachable Intrathoracic Masses – A Study of 100 Cases',
+        authors: 'Sarker RN, Rabbi AF, Hossain A, Quddus MA, Chowdhury N, Sarker T, Kumu FK, Azad KAK',
+        journal: 'Journal of Dhaka Medical College, 2011; 20(1): 25–31',
+        url: 'https://www.banglajol.info/index.php/JDMC/article/view/8568/6409'
+      },
+      {
+        year: '2009–2010',
+        yearLabel: '2010',
+        title: 'Correlation of Clinical and Computed Tomographic Diagnosis in Patients of Cerebrovascular Disease',
+        authors: 'Sarker RN, Rabbi AF, Hossain MZ, Hossain A, Quddus MA, Mohammad QD, et al.',
+        journal: 'Journal of Dhaka Medical College, Vol. 19, No. 2, October 2010, pp. 101–108',
+        url: 'https://banglajol.info/index.php/JDMC/article/view/7078/5365'
+      },
+      {
+        year: '2009–2010',
+        yearLabel: '2009',
+        title: 'Analysis of Risk Factors Associated with Stroke in Young Adults: A Prospective Study',
+        authors: 'Hossain MZ, Ahmed SU, Sarder MH, Dasgupta R, Das A, Sarker RN, Azad KAK, Arif SM, Mohammad QD',
+        journal: 'Journal of Dhaka Medical College, 2009; 18(2): 95–99',
+        url: 'https://www.banglajol.info/index.php/JDMC/article/download/6265/4832'
+      },
+      {
+        year: 'all-extra',
+        yearLabel: 'JBCPS',
+        title: 'Listed Academic Contribution — Journal of Bangladesh College of Physicians and Surgeons',
+        authors: 'Prof. Dr. R.N. Sarker (Dhaka Medical College, Radiology & Imaging)',
+        journal: 'Journal of Bangladesh College of Physicians and Surgeons (JBCPS)',
+        url: 'https://banglajol.info/index.php/JBCPS/article/view/4202/3454'
+      }
+    ];
+
+    const faqData = [
+      {
+        qEn: 'What is Interventional Radiology and how does it help patients?',
+        qBn: 'ইন্টারভেনশনাল রেডিওলজি কী এবং এটি রোগীদের কীভাবে সাহায্য করে?',
+        aEn: 'Interventional Radiology uses advanced imaging (CT, Ultrasound, Fluoroscopy) to perform targeted diagnostic biopsies and minimally invasive treatments through tiny pinhole access—often reducing pain, hospital stay, and recovery time compared to open surgery.',
+        aBn: 'ইন্টারভেনশনাল রেডিওলজিতে সিটি স্ক্যান বা আল্ট্রাসাউন্ডের সাহায্যে বড় কোনো অস্ত্রোপচার ছাড়াই সূক্ষ্মভাবে রোগ নির্ণয় (যেমন বায়োপসি/এফএনএসি) ও চিকিৎসা করা হয়, যা ব্যথা ও হাসপাতালে থাকার সময় কমায়।'
+      },
+      {
+        qEn: 'What should I bring for a consultation with Prof. Dr. R.N. Sarker (Robin)?',
+        qBn: 'কনসালটেশনের সময় কী কী কাগজপত্র সাথে আনতে হবে?',
+        aEn: 'Please bring all previous CT, MRI, PET-CT, or X-ray films/CDs along with written reports, your referring physician’s prescription, and recent blood test results.',
+        aBn: 'অনুগ্রহ করে পূর্ববর্তী সকল সিটি, এমআরআই, পেট-সিটি বা এক্স-রে ফিল্ম/সিডি, লিখিত রিপোর্ট, রেফারেন্স প্রেসক্রিপশন এবং সাম্প্রতিক রক্ত পরীক্ষার রিপোর্ট সাথে আনবেন।'
+      },
+      {
+        qEn: 'Where can I consult Prof. Dr. R.N. Sarker (Robin) in Dhaka?',
+        qBn: 'ঢাকায় কোথায় প্রফেসর ডক্টর আর. এন. সরকার (রবিন)-কে দেখানো যাবে?',
+        aEn: 'He serves as Senior Consultant & Coordinator at Bangladesh Specialized Hospital PLC (21 Shyamoli, Mirpur Road, Dhaka-1207; Hotline: 10633) and is also listed at Ibn Sina Diagnostic & Imaging Center, Dhanmondi (House # 48, Road # 9/A).',
+        aBn: 'তিনি বাংলাদেশ স্পেশালাইজড হাসপাতাল পিএলসি (২১ শ্যামলী, মিরপুর রোড, ঢাকা-১২০৭; হটলাইন: ১০৬৩৩)-এর সিনিয়র কনসালটেন্ট ও কো-অর্ডিনেটর। এছাড়া ইবনে সিনা ডায়াগনস্টিক অ্যান্ড ইমেজিং সেন্টার, ধানমন্ডি-তেও তালিকাভুক্ত রয়েছেন।'
+      }
+    ];
+
+    let state = {
+      lang: 'en',
+      expFilter: 'all',
+      activeProc: 'fnac',
+      pubYear: 'all',
+      pubQuery: '',
+      openFaq: 0,
+      selectedSlot: 'Morning'
+    };
+
+    function renderExpertise() {
+      const grid = document.getElementById('expertiseGrid');
+      const items = expertiseData.filter(item => state.expFilter === 'all' || item.category === state.expFilter);
+      grid.innerHTML = items.map(item => `
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-5 hover:border-teal-300 hover:shadow-md transition-all">
+          <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center mb-4">
+            <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-bold text-navy-900">${state.lang === 'en' ? item.titleEn : item.titleBn}</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">${state.lang === 'en' ? item.descEn : item.descBn}</p>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function renderProcedures() {
+      const tabs = document.getElementById('procTabs');
+      const detail = document.getElementById('procDetail');
+
+      tabs.innerHTML = proceduresData.map(p => {
+        const active = p.id === state.activeProc;
+        return `
+          <button type="button" data-proc-id="${p.id}" class="proc-tab-btn w-full text-left p-4 rounded-2xl border transition-all flex items-center justify-between gap-3 ${active ? 'bg-navy-900 text-white border-navy-900 shadow-md' : 'bg-slate-50 hover:bg-slate-100 text-navy-900 border-slate-200'}">
+            <div class="flex items-center gap-3">
+              <div class="w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${active ? 'bg-teal-600 text-white' : 'bg-white text-teal-700 border border-slate-200'}">
+                <i data-lucide="${p.icon}" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="text-sm font-bold">${state.lang === 'en' ? p.titleEn : p.titleBn}</div>
+                <div class="text-[11px] ${active ? 'text-teal-300' : 'text-slate-500'}">${state.lang === 'en' ? p.tagEn : p.tagBn}</div>
+              </div>
+            </div>
+            <i data-lucide="chevron-right" class="w-4 h-4 shrink-0 ${active ? 'text-teal-300' : 'text-slate-400'}"></i>
+          </button>
+        `;
+      }).join('');
+
+      const activeItem = proceduresData.find(p => p.id === state.activeProc) || proceduresData[0];
+      detail.innerHTML = `
+        <div class="space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold">
+            <i data-lucide="${activeItem.icon}" class="w-3.5 h-3.5"></i>
+            <span>${state.lang === 'en' ? activeItem.tagEn : activeItem.tagBn}</span>
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold text-navy-900">${state.lang === 'en' ? activeItem.titleEn : activeItem.titleBn}</h3>
+          <div class="space-y-4">
+            <div class="bg-white rounded-xl border border-slate-200/80 p-4">
+              <div class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-1">${state.lang === 'en' ? 'Overview' : 'পদ্ধতি পরিচিতি'}</div>
+              <p class="text-sm text-slate-600 leading-relaxed">${state.lang === 'en' ? activeItem.whatEn : activeItem.whatBn}</p>
+            </div>
+            <div class="bg-white rounded-xl border border-slate-200/80 p-4">
+              <div class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-1">${state.lang === 'en' ? 'Patient Preparation' : 'রোগীর প্রস্তুতি'}</div>
+              <p class="text-sm text-slate-600 leading-relaxed">${state.lang === 'en' ? activeItem.prepEn : activeItem.prepBn}</p>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll('.proc-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeProc = btn.getAttribute('data-proc-id');
+          renderProcedures();
+        });
+      });
+
+      lucide.createIcons();
+    }
+
+    function renderTimeline() {
+      const container = document.getElementById('timelineContainer');
+      container.innerHTML = timelineData.map((item, idx) => `
+        <div class="relative pl-10 md:pl-14">
+          <div class="absolute left-2 md:left-4 top-1.5 w-4 h-4 rounded-full border-2 border-white ${idx === 0 ? 'bg-teal-600 ring-4 ring-teal-100' : 'bg-navy-900'}"></div>
+          <div class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200/70 text-[11px] font-semibold mb-2">
+              ${state.lang === 'en' ? item.period : item.periodBn}
+            </span>
+            <h3 class="text-base font-bold text-navy-900">${state.lang === 'en' ? item.titleEn : item.titleBn}</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">${state.lang === 'en' ? item.descEn : item.descBn}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderPublications() {
+      const list = document.getElementById('pubList');
+      const q = state.pubQuery.trim().toLowerCase();
+      const filtered = publicationsData.filter(pub => {
+        const yearMatch = state.pubYear === 'all' || pub.year === state.pubYear;
+        const textMatch = !q || pub.title.toLowerCase().includes(q) || pub.authors.toLowerCase().includes(q) || pub.journal.toLowerCase().includes(q);
+        return yearMatch && textMatch;
+      });
+
+      if (filtered.length === 0) {
+        list.innerHTML = `<div class="bg-slate-50 rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">${state.lang === 'en' ? 'No matching publications found.' : 'কোনো গবেষণাপত্র পাওয়া যায়নি।'}</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map(pub => `
+        <article class="bg-slate-50 rounded-2xl border border-slate-200/90 p-5 hover:border-teal-300 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded-md bg-navy-900/5 text-navy-900 text-[11px] font-bold">${pub.yearLabel}</span>
+              <span class="text-xs text-teal-700 font-medium">${pub.journal}</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-navy-900 leading-snug">${pub.title}</h3>
+            <p class="text-xs text-slate-500">${pub.authors}</p>
+          </div>
+          <a href="${pub.url}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:bg-teal-50 hover:border-teal-300 text-navy-900 hover:text-teal-700 text-xs font-semibold transition-colors self-start sm:self-center">
+            <span>${state.lang === 'en' ? 'Read Paper' : 'পেপার পড়ুন'}</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </article>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function renderFaq() {
+      const list = document.getElementById('faqList');
+      list.innerHTML = faqData.map((item, idx) => {
+        const isOpen = state.openFaq === idx;
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200/90 overflow-hidden">
+            <button type="button" data-faq-idx="${idx}" class="faq-toggle w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors">
+              <span class="text-sm sm:text-base font-bold text-navy-900">${state.lang === 'en' ? item.qEn : item.qBn}</span>
+              <i data-lucide="chevron-down" class="w-4 h-4 text-teal-700 shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}"></i>
+            </button>
+            <div class="${isOpen ? 'block' : 'hidden'} px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+              ${state.lang === 'en' ? item.aEn : item.aBn}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.faq-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-faq-idx'));
+          state.openFaq = state.openFaq === idx ? -1 : idx;
+          renderFaq();
+        });
+      });
+
+      lucide.createIcons();
+    }
+
+    function applyLanguage() {
+      const dict = i18n[state.lang];
+      document.body.classList.toggle('lang-bn', state.lang === 'bn');
+      document.documentElement.lang = state.lang === 'en' ? 'en' : 'bn';
+      document.getElementById('langLabel').textContent = state.lang === 'en' ? 'বাংলা' : 'EN';
+      document.getElementById('pubSearch').placeholder = state.lang === 'en' ? 'Search topic or keyword...' : 'বিষয় বা কীওয়ার্ড দিয়ে খুঁজুন...';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      renderExpertise();
+      renderProcedures();
+      renderTimeline();
+      renderPublications();
+      renderFaq();
+    }
+
+    function openModal(chamberName) {
+      const modal = document.getElementById('bookingModal');
+      if (chamberName) {
+        document.getElementById('chamberSelect').value = chamberName;
+      }
+      document.getElementById('bookingForm').classList.remove('hidden');
+      document.getElementById('bookingSuccess').classList.add('hidden');
+      document.getElementById('formError').classList.add('hidden');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('bookingModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const photo = document.getElementById('doctorPhoto');
+      const fallback = document.getElementById('photoFallback');
+      photo.addEventListener('error', () => {
+        photo.classList.add('hidden');
+        fallback.classList.remove('hidden');
+        fallback.classList.add('flex');
+      });
+
+      document.getElementById('langToggle').addEventListener('click', () => {
+        state.lang = state.lang === 'en' ? 'bn' : 'en';
+        applyLanguage();
+      });
+
+      const mobileMenu = document.getElementById('mobileMenu');
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      document.querySelectorAll('.exp-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.expFilter = btn.getAttribute('data-exp-filter');
+          document.querySelectorAll('.exp-tab').forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('bg-navy-900', active);
+            b.classList.toggle('text-white', active);
+            b.classList.toggle('text-slate-600', !active);
+          });
+          renderExpertise();
+        });
+      });
+
+      document.getElementById('pubSearch').addEventListener('input', (e) => {
+        state.pubQuery = e.target.value;
+        renderPublications();
+      });
+      document.querySelectorAll('.pub-year-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.pubYear = btn.getAttribute('data-pub-year');
+          document.querySelectorAll('.pub-year-btn').forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('bg-navy-900', active);
+            b.classList.toggle('text-white', active);
+            b.classList.toggle('text-slate-600', !active);
+          });
+          renderPublications();
+        });
+      });
+
+      document.getElementById('openModalNav').addEventListener('click', () => openModal());
+      document.getElementById('openModalHero').addEventListener('click', () => openModal());
+      document.getElementById('openModalMobile').addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        openModal();
+      });
+      document.querySelectorAll('.book-chamber-btn').forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn.getAttribute('data-book-chamber')));
+      });
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('bookingModal').addEventListener('click', (e) => {
+        if (e.target.id === 'bookingModal') closeModal();
+      });
+
+      document.querySelectorAll('.slot-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedSlot = btn.getAttribute('data-slot');
+          document.querySelectorAll('.slot-btn').forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('border-teal-600', active);
+            b.classList.toggle('bg-teal-50', active);
+            b.classList.toggle('text-teal-800', active);
+            b.classList.toggle('border-slate-200', !active);
+            b.classList.toggle('bg-white', !active);
+            b.classList.toggle('text-slate-600', !active);
+          });
+        });
+      });
+
+      document.getElementById('bookingForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('patientName').value.trim();
+        const phone = document.getElementById('patientPhone').value.trim();
+        const chamber = document.getElementById('chamberSelect').value;
+        const err = document.getElementById('formError');
+
+        if (!name || !phone) {
+          err.textContent = state.lang === 'en' ? 'Please enter both patient name and phone number.' : 'অনুগ্রহ করে রোগীর নাম ও মোবাইল নম্বর দিন।';
+          err.classList.remove('hidden');
+          return;
+        }
+        err.classList.add('hidden');
+
+        const summary = `Doctor: Prof. Dr. R.N. Sarker (Robin) | Chamber: ${chamber} | Slot: ${state.selectedSlot} | Patient: ${name} | Phone: ${phone}`;
+        document.getElementById('summaryText').textContent = summary;
+        document.getElementById('bookingForm').classList.add('hidden');
+        document.getElementById('bookingSuccess').classList.remove('hidden');
+      });
+
+      document.getElementById('resetBookingBtn').addEventListener('click', () => {
+        document.getElementById('bookingForm').reset();
+        document.getElementById('bookingSuccess').classList.add('hidden');
+        document.getElementById('bookingForm').classList.remove('hidden');
+      });
+
+      document.getElementById('copySummaryBtn').addEventListener('click', () => {
+        const text = document.getElementById('summaryText').textContent;
+        const label = document.getElementById('copyBtnLabel');
+        const doneText = state.lang === 'en' ? 'Copied!' : 'কপি হয়েছে!';
+        const origText = i18n[state.lang].copyBtn;
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            label.textContent = doneText;
+            setTimeout(() => { label.textContent = origText; }, 1800);
+          }).catch(() => {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            label.textContent = doneText;
+            setTimeout(() => { label.textContent = origText; }, 1800);
+          });
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          label.textContent = doneText;
+          setTimeout(() => { label.textContent = origText; }, 1800);
+        }
+      });
+
+      applyLanguage();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
